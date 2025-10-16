@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Procesador</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      /* Estilos para tarjetas */
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      /* Imagen principal */
+      .main-img {
+        max-width: 100%;
+        border-radius: 12px;
+        display: block;
+        margin: 20px auto;
+      }
+
+      /* Estilo para video */
+      .video-container iframe {
+        width: 100%;
+        max-width: 560px;
+        height: 315px;
+        border-radius: 12px;
+        border: none;
+        display: block;
+        margin: 0 auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Procesador</h1>
+
+      <h3>
+        El procesador, también llamado Unidad Central de Procesamiento o CPU (Central Processing Unit), es el componente principal y más importante de una computadora o dispositivo inteligente. Es el encargado de ejecutar todas las instrucciones y operaciones lógicas, aritméticas y de control que permiten el funcionamiento del sistema.
+        Se le conoce como el “cerebro de la computadora” porque interpreta y procesa las órdenes provenientes del sistema operativo, los programas y los periféricos, permitiendo que todo el equipo funcione correctamente.
+       El procesador trabaja a una velocidad extremadamente alta, medida en gigahercios (GHz), y su rendimiento depende de múltiples factores como la cantidad de núcleos, hilos, memoria caché y arquitectura.
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>Coordina y dirige el flujo de información entre los distintos componentes del sistema (memoria, dispositivos de entrada/salida, etc.).</li>
+        <li>Opera con números y datos, realizando sumas, restas, multiplicaciones, divisiones, y operaciones lógicas como AND, OR, NOT, etc.</li>
+        <li>Usa un reloj interno para coordinar las tareas, asegurando que todas las operaciones ocurran en el orden y momento correctos.</li>
+      </ul>
+
+      <!-- Imagen del procesador -->
+      <img
+        src="Imagenes/procesador.jpg"
+        alt="Imagen del Procesador"
+        class="main-img"
+      />
+
+      <!-- Video explicativo -->
+      <h2>Video explicativo:</h2>
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/LryQv5JHDtc" 
+          title="Video explicativo procesador"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <!-- Tipos de Procesadores -->
+      <section>
+        <h2>Tipos de Procesadores</h2>
+
+        <div class="tipos-container">
+          <!-- Tipo 1: Intel -->
+          <div class="tipo-card">
+            <img src="Imagenes/intel.avif" alt="Procesador Intel" />
+            <h3>Intel</h3>
+            <p>
+              Fabricante líder reconocido por sus CPUs para computadoras de escritorio, portátiles y servidores, destacando la serie Core.
+            </p>
+          </div>
+
+          <!-- Tipo 2: AMD -->
+          <div class="tipo-card">
+            <img src="Imagenes/amd.avif" alt="Procesador AMD" />
+            <h3>AMD</h3>
+            <p>
+              Competidor principal de Intel, conocido por sus procesadores Ryzen y EPYC, con buena relación precio-rendimiento.
+            </p>
+          </div>
+
+          <!-- Tipo 3: ARM -->
+          <div class="tipo-card">
+            <img src="Imagenes/arm.jpg" alt="Procesador ARM" />
+            <h3>ARM</h3>
+            <p>
+              Arquitectura muy popular en dispositivos móviles, tablets y sistemas embebidos por su eficiencia energética.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

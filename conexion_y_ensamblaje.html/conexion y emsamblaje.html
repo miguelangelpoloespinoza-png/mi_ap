@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conexión y Ensamblaje</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f4f4f4;
+        color: #333;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+      }
+
+      h1 {
+        text-align: center;
+        color: #2575fc;
+        margin-bottom: 20px;
+      }
+
+      h3 {
+        text-align: justify;
+        line-height: 1.6;
+        margin-bottom: 40px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      .main-img {
+        max-width: 100%;
+        border-radius: 12px;
+        display: block;
+        margin: 20px auto;
+      }
+
+      /* Video a pantalla completa */
+      .video-container {
+        position: relative;
+        width: 100%;
+        padding-bottom: 56.25%; /* 16:9 */
+        height: 0;
+        margin-bottom: 40px;
+      }
+
+      .video-container iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: none;
+        border-radius: 12px;
+      }
+
+      /* Botón regresar */
+      .btn-regresar {
+        display: inline-block;
+        background-color: #2575fc;
+        color: white;
+        padding: 12px 24px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background-color 0.3s ease;
+        margin: 40px auto;
+        text-align: center;
+      }
+
+      .btn-regresar:hover {
+        background-color: #1a5ed9;
+      }
+
+      .btn-container {
+        text-align: center;
+      }
+
+      @media (max-width: 768px) {
+        .tipos-container {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Conexión y Ensamblaje de Computadoras</h1>
+
+      <h3>
+        El ensamblaje de una computadora implica conectar correctamente todos los componentes internos y externos 
+        del equipo para garantizar su funcionamiento óptimo. A continuación se detallan los pasos esenciales para 
+        realizar un ensamblaje completo y seguro.
+      </h3>
+
+      <h2>Video explicativo:</h2>
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/6QBYR0RCGzs"
+          title="Video explicativo ensamblaje de computadora"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <section>
+        <h2>Pasos para Conexión y Ensamblaje</h2>
+        <div class="tipos-container">
+          <div class="tipo-card">
+            <h3>1. Preparación del Área de Trabajo</h3>
+            <p>Limpia la zona y evita electricidad estática. Ten a mano herramientas como destornillador, pasta térmica, cables SATA y tornillos.</p>
+          </div>
+          <div class="tipo-card">
+            <h3>2. Instalación de la Placa Madre</h3>
+            <p>Coloca los separadores metálicos, alinea la placa madre y fija con tornillos. Inserta el procesador y el disipador con pasta térmica.</p>
+          </div>
+          <div class="tipo-card">
+            <h3>3. Instalación de Memoria y Almacenamiento</h3>
+            <p>Inserta RAM en sus ranuras y los discos duros/SSD en bahías o ranuras M.2. Conecta los cables SATA.</p>
+          </div>
+          <div class="tipo-card">
+            <h3>4. Conexión de la Fuente de Poder</h3>
+            <p>Instala la PSU y conecta los cables principales: ATX 24 pines, EPS 8 pines, SATA y PCIe para tarjetas gráficas.</p>
+          </div>
+          <div class="tipo-card">
+            <h3>5. Conexión de Cables Frontales</h3>
+            <p>Conecta botones de encendido, reinicio, LEDs, USB y audio en los pines de la placa madre según el manual.</p>
+          </div>
+          <div class="tipo-card">
+            <h3>6. Prueba de Encendido</h3>
+            <p>Conecta monitor, teclado y ratón. Enciende el equipo y verifica que todos los ventiladores funcionen y la BIOS reconozca los componentes.</p>
+          </div>
+          <div class="tipo-card">
+            <h3>7. Instalación del Sistema Operativo</h3>
+            <p>Inserta USB con Windows o Linux, configura BIOS para arrancar desde él y sigue los pasos de instalación y drivers.</p>
+          </div>
+          <div class="tipo-card">
+            <h3>8. Pruebas y Configuración Final</h3>
+            <p>Instala drivers actualizados, prueba rendimiento y temperatura, organiza los cables internos y cierra el gabinete.</p>
+          </div>
+        </div>
+      </section>
+
+      <img src="imagen/alexander.jpg" alt="Proceso de ensamblaje" class="main-img" width="400"/>
+
+      <div class="btn-container">
+        <a href="index.html" class="btn-regresar">Regresar</a>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyectores</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      .main-img {
+        max-width: 100%;
+        border-radius: 12px;
+        display: block;
+        margin: 20px auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Proyectores</h1>
+
+      <h3>
+        Un <strong>proyector</strong> es un dispositivo de salida que permite mostrar imágenes o videos en una superficie amplia, como una pantalla o pared, a partir de una señal proveniente de una computadora, reproductor o cualquier otro dispositivo multimedia.
+        Son ampliamente utilizados en presentaciones educativas, reuniones de negocios, cine en casa y eventos. Los proyectores permiten compartir contenido visual con un grupo grande de personas, haciendo que la información sea más accesible y visible.
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>Proyectar imágenes, videos o presentaciones desde una computadora u otro dispositivo.</li>
+        <li>Ampliar contenido para que sea visible por grandes audiencias.</li>
+        <li>Usarse en ambientes educativos, profesionales o de entretenimiento.</li>
+      </ul>
+
+      <!-- Imagen principal -->
+      <img
+        src="Imagenes/proyectores.jpg"
+        alt="Proyector digital"
+        class="main-img"
+        width="500"
+      />
+
+      <!-- Tipos de proyectores -->
+      <section>
+        <h2>Tipos de Proyectores</h2>
+
+        <div class="tipos-container">
+          <!-- Proyector DLP -->
+          <div class="tipo-card">
+            <img src="Imagenes/dlp.jpeg" alt="Proyector DLP" />
+            <h3>Proyector DLP</h3>
+            <p>
+              Utiliza microespejos para proyectar la imagen. Ofrece buena calidad y colores intensos, ideal para películas y presentaciones.
+            </p>
+          </div>
+
+          <!-- Proyector LCD -->
+          <div class="tipo-card">
+            <img src="Imagenes/lcd.jpeg" alt="Proyector LCD" />
+            <h3>Proyector LCD</h3>
+            <p>
+              Emplea paneles de cristal líquido. Produce imágenes nítidas y brillantes, ideal para entornos educativos y de oficina.
+            </p>
+          </div>
+
+          <!-- Proyector LED -->
+          <div class="tipo-card">
+            <img src="Imagenes/led.jpeg" alt="Proyector LED" />
+            <h3>Proyector LED</h3>
+            <p>
+              Usa luces LED como fuente de iluminación. Es eficiente, de larga duración y perfecto para uso doméstico.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

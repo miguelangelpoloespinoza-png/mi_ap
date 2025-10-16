@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flash Memory</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      /* Estilos para tipos de flash memory */
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Flash Memory</h1>
+
+      <h3>
+        La memoria flash es un tipo de memoria no volátil que puede almacenar
+        datos incluso cuando el dispositivo está apagado. Es utilizada
+        ampliamente en dispositivos electrónicos modernos como pendrives (USB),
+        tarjetas SD, SSD (unidades de estado sólido), cámaras digitales,
+        smartphones, entre otros. Fue desarrollada en la década de 1980 como una
+        evolución de la memoria EEPROM (Electrically Erasable Programmable
+        Read-Only Memory), permitiendo una forma más rápida y eficiente de leer,
+        escribir y borrar datos eléctricamente.
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>
+          Conserva los datos aunque se apague el dispositivo o se interrumpa la
+          energía.
+        </li>
+        <li>
+          Permite borrar y volver a escribir datos muchas veces (aunque con un
+          límite de ciclos).
+        </li>
+        <li>
+          Ofrece alta velocidad de lectura y escritura comparado con discos
+          duros tradicionales.
+        </li>
+      </ul>
+
+      <!-- Imagen de la flash memory -->
+      <img
+        src="Imagenes/flash.jpg"
+        alt="Imagen de flash memory"
+        height="200"
+        width="200"
+      />
+
+      <!-- Título del video -->
+      <h2>Video explicativo:</h2>
+
+      <!-- Contenedor para centrar el video -->
+      <div style="display: flex; justify-content: center;">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/h5SkT84XuWw"
+          title="Video explicativo sobre la flash memory"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <!-- Apartado: Tipos de Memoria Flash -->
+      <section>
+        <h2>Tipos de Memoria Flash</h2>
+
+        <div class="tipos-container">
+          <!-- Tipo 1: Pendrive USB -->
+          <div class="tipo-card">
+            <img src="Imagenes/usb.jpg" alt="Pendrive USB" />
+            <h3>Pendrive USB</h3>
+            <p>Dispositivo portátil muy común, usado para transferir y almacenar archivos fácilmente mediante conexión USB.</p>
+          </div>
+
+          <!-- Tipo 2: Tarjeta SD -->
+          <div class="tipo-card">
+            <img src="Imagenes/sd.jpg" alt="Tarjeta SD" />
+            <h3>Tarjeta SD</h3>
+            <p>Utilizada en cámaras, drones, y dispositivos móviles para expandir almacenamiento o guardar multimedia.</p>
+          </div>
+
+          <!-- Tipo 3: Unidad SSD -->
+          <div class="tipo-card">
+            <img src="Imagenes/ssdp.jpg" alt="Unidad SSD" />
+            <h3>Unidad SSD</h3>
+            <p>Unidad de estado sólido que usa memoria flash para ofrecer gran velocidad de arranque y carga de programas.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

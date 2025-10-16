@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disco Duro</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      /* Estilos para el apartado de tipos de disco duro */
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Disco Duro</h1>
+
+      <h3>
+        El disco duro (HDD, por sus siglas en inglés: Hard Disk Drive) es un
+        dispositivo de almacenamiento de datos permanente que se encuentra en la
+        mayoría de las computadoras. Su función principal es guardar el sistema
+        operativo, programas, archivos y todo tipo de datos, incluso cuando el
+        equipo está apagado. Internamente, funciona con uno o varios platos
+        giratorios recubiertos de material magnético, sobre los que un cabezal
+        de lectura/escritura se desplaza para acceder a los datos
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>
+          En la actualidad, los discos duros tienen capacidades que van desde
+          500 GB hasta más de 20 TB, siendo común encontrar unidades de 1 TB, 2
+          TB, 4 TB y 8 TB en equipos personales o servidores.
+        </li>
+        <li>
+          A mayor capacidad, más datos se pueden guardar: desde el sistema
+          operativo y programas, hasta archivos multimedia, bases de datos y
+          videojuegos.
+        </li>
+        <li>
+          Memoria rápida incorporada que ayuda a mejorar el rendimiento al
+          almacenar datos temporalmente.
+        </li>
+      </ul>
+
+      <!-- Imagen del disco duro -->
+      <img
+        src="Imagenes/disco duro.webp"
+        alt="Imagen de Disco Duro"
+        height="200"
+        width="200"
+      />
+
+      <!-- Título del video -->
+      <h2>Video explicativo:</h2>
+
+      <!-- Contenedor para centrar el video -->
+      <div style="display: flex; justify-content: center;">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/pVluMGSSB2k"
+          title="Video explicativo sobre el disco duro"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <!-- Apartado: Tipos de Disco Duro -->
+      <section>
+        <h2>Tipos de Disco Duro</h2>
+
+        <div class="tipos-container">
+          <!-- Tipo 1: HDD -->
+          <div class="tipo-card">
+            <img
+              src="Imagenes/hdd.webp"
+              alt="Disco Duro HDD"
+            />
+            <h3>Disco Duro Mecánico (HDD)</h3>
+            <p>Disco tradicional con platos giratorios y cabezal de lectura magnético. Económico y con alta capacidad.</p>
+          </div>
+
+          <!-- Tipo 2: SSD -->
+          <div class="tipo-card">
+            <img
+              src="Imagenes/ssd.webp"
+              alt="Disco Duro SSD"
+            />
+            <h3>Unidad de Estado Sólido (SSD)</h3>
+            <p>Almacenamiento rápido basado en memoria flash. Mayor velocidad y resistencia a golpes, pero más caro por GB.</p>
+          </div>
+
+          <!-- Tipo 3: SSHD -->
+          <div class="tipo-card">
+            <img
+              src="Imagenes/sshd.webp"
+              alt="Disco Duro SSHD"
+            />
+            <h3>Unidad Híbrida (SSHD)</h3>
+            <p>Combinación de disco mecánico y memoria flash para mejorar velocidad manteniendo gran capacidad.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

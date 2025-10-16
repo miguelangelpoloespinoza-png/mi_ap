@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ventilador</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      /* Estilos para tarjetas */
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      /* Imagen principal */
+      .main-img {
+        max-width: 100%;
+        border-radius: 12px;
+        display: block;
+        margin: 20px auto;
+      }
+
+      /* Estilo para video */
+      .video-container iframe {
+        width: 100%;
+        max-width: 560px;
+        height: 315px;
+        border-radius: 12px;
+        border: none;
+        display: block;
+        margin: 0 auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Ventilador</h1>
+
+      <h3>
+        El ventilador de computadora (también conocido como cooler o fan) es un dispositivo electromecánico cuya función principal es mantener una temperatura adecuada en el interior del equipo, disipando el calor generado por los componentes electrónicos, especialmente el procesador (CPU), la tarjeta gráfica (GPU), la fuente de poder y el chipset de la placa madre.
+        Dado que el sobrecalentamiento puede provocar fallos de funcionamiento, pérdida de rendimiento e incluso daños permanentes, los ventiladores son esenciales para garantizar la estabilidad, eficiencia y vida útil de la computadora.
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>El ventilador se encarga de disipar el calor generado por los componentes internos (como el procesador, tarjeta gráfica y fuente de poder), evitando el sobrecalentamiento y mejorando el rendimiento del equipo.</li>
+        <li>Se mide en revoluciones por minuto. A mayor RPM, el ventilador mueve más aire, pero también puede generar más ruido. Algunos ventiladores tienen control automático de velocidad según la temperatura.</li>
+        <li>Existen distintos tamaños (como 80 mm, 120 mm, 140 mm). El tamaño influye en la cantidad de aire que puede mover (medido en CFM), así como en el nivel de ruido y la compatibilidad con el gabinete.</li>
+      </ul>
+
+      <!-- Imagen del ventilador -->
+      <img
+        src="Imagenes/ventilador.webp"
+        alt="Imagen del ventilador"
+        class="main-img"
+        width="200"
+      />
+
+      <!-- Título del video -->
+      <h2>Video explicativo:</h2>
+
+      <!-- Contenedor para centrar el video -->
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/j18qQwNzbuU"
+          title="Video explicativo ventilador"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <!-- Tipos de Ventiladores -->
+      <section>
+        <h2>Tipos de Ventiladores</h2>
+
+        <div class="tipos-container">
+          <!-- Tipo 1: Ventilador de CPU -->
+          <div class="tipo-card">
+            <img src="Imagenes/cpu.webp" alt="Ventilador CPU" />
+            <h3>Ventilador de CPU</h3>
+            <p>
+              Se coloca directamente sobre el procesador para disipar el calor generado durante su funcionamiento intensivo.
+            </p>
+          </div>
+
+          <!-- Tipo 2: Ventilador de caja -->
+          <div class="tipo-card">
+            <img src="Imagenes/caja.jpg" alt="Ventilador de caja" />
+            <h3>Ventilador de Caja</h3>
+            <p>
+              Se instala en el gabinete para crear un flujo de aire constante, extrayendo aire caliente o introduciendo aire frío.
+            </p>
+          </div>
+
+          <!-- Tipo 3: Ventilador GPU -->
+          <div class="tipo-card">
+            <img src="Imagenes/gpu.jpg" alt="Ventilador GPU" />
+            <h3>Ventilador de GPU</h3>
+            <p>
+              Integrado en las tarjetas gráficas, enfría la GPU durante tareas gráficas pesadas como juegos o edición de video.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

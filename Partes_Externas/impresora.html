@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Impresora</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      .main-img {
+        max-width: 100%;
+        border-radius: 12px;
+        display: block;
+        margin: 20px auto;
+      }
+
+      .video-container {
+        width: 100%;
+        max-width: 560px;
+        margin: 0 auto 40px;
+      }
+
+      .video-container iframe {
+        width: 100%;
+        height: 315px;
+        border-radius: 12px;
+        border: none;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Impresora</h1>
+
+      <h3>
+        Una <strong>impresora</strong> es un dispositivo periférico que permite producir una copia en papel (impresión) de documentos almacenados en formato digital. Es uno de los dispositivos de salida más comunes en oficinas, hogares e instituciones educativas.
+        Existen diversos tipos de impresoras según su tecnología y propósito. Algunas se especializan en velocidad, otras en calidad o bajo costo. Además, hay impresoras multifunción que también escanean, copian y envían faxes.
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>Imprimir documentos, imágenes y fotografías desde una computadora u otros dispositivos.</li>
+        <li>Permitir funciones adicionales como escaneo, copiado y envío de fax (en modelos multifunción).</li>
+        <li>Conectividad mediante USB, red cableada, Wi-Fi o Bluetooth.</li>
+      </ul>
+
+      <!-- Imagen principal -->
+      <img
+        src="Imagenes/impresora.jpg"
+        alt="Ejemplo de impresora"
+        class="main-img"
+        width="500"
+      />
+
+      <!-- Título del video -->
+      <h2>Video explicativo:</h2>
+
+      <!-- Video correctamente integrado -->
+      <div class="video-container">
+        <iframe 
+          src="https://www.youtube.com/embed/vv0BIn3f7a8" 
+          title="Video sobre impresoras" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- Tipos de impresoras -->
+      <section>
+        <h2>Tipos de Impresoras</h2>
+
+        <div class="tipos-container">
+          <!-- Impresora de inyección de tinta -->
+          <div class="tipo-card">
+            <img src="Imagenes/inyeccion.jpg" alt="Inyección de tinta" />
+            <h3>Inyección de Tinta</h3>
+            <p>
+              Utiliza cartuchos que expulsan pequeñas gotas de tinta. Ideal para uso doméstico y buena calidad fotográfica.
+            </p>
+          </div>
+
+          <!-- Impresora láser -->
+          <div class="tipo-card">
+            <img src="Imagenes/laser.jpg" alt="Impresora láser" />
+            <h3>Impresora Láser</h3>
+            <p>
+              Usa tóner en lugar de tinta. Es rápida, eficiente y recomendada para oficinas y grandes volúmenes de impresión.
+            </p>
+          </div>
+
+          <!-- Impresora matricial -->
+          <div class="tipo-card">
+            <img src="Imagenes/matricial.jpg" alt="Impresora matricial" />
+            <h3>Impresora Matricial</h3>
+            <p>
+              Utiliza una cinta entintada y agujas. Aunque antigua, sigue siendo útil en entornos donde se requieren formularios continuos.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

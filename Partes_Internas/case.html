@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Case de Computadora</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      .main-img {
+        max-width: 100%;
+        border-radius: 12px;
+        display: block;
+        margin: 20px auto;
+      }
+
+      .video-container {
+        width: 100%;
+        max-width: 560px;
+        margin: 0 auto 40px;
+      }
+
+      .video-container iframe {
+        width: 100%;
+        height: 315px;
+        border-radius: 12px;
+        border: none;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Case de Computadora</h1>
+
+      <h3>
+        El <strong>case de computadora</strong> es la estructura física que alberga y protege todos los componentes internos de una computadora, como la placa base, fuente de poder, discos duros, y tarjetas de expansión. Además, ayuda a la ventilación y organización interna del hardware.
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>Protege los componentes internos contra golpes, polvo y daños físicos.</li>
+        <li>Facilita la correcta ventilación para evitar el sobrecalentamiento.</li>
+        <li>Permite organizar los componentes y cables para un mejor mantenimiento y flujo de aire.</li>
+      </ul>
+
+      <!-- Imagen principal -->
+      <img
+        src="Imagenes/case.webp"
+        alt="Ejemplo de case de computadora"
+        class="main-img"
+        width="500"
+      />
+
+      <!-- Título del video -->
+      <h2>Video explicativo:</h2>
+
+      <!-- Video correctamente embebido -->
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/Ee0L12dsBEs"
+          title="Video sobre case de computadora"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- Tipos de case de computadora -->
+      <section>
+        <h2>Tipos de Case de Computadora</h2>
+
+        <div class="tipos-container">
+          <!-- Case Torre -->
+          <div class="tipo-card">
+            <img src="Imagenes/torre.jpg" alt="Case Torre" />
+            <h3>Case Torre</h3>
+            <p>
+              Es el tipo más común y espacioso, ideal para ensamblajes con muchos componentes o sistemas de refrigeración avanzados.
+            </p>
+          </div>
+
+          <!-- Case Mini-Torre -->
+          <div class="tipo-card">
+            <img src="Imagenes/minii.jpg" alt="Case Mini-Torre" />
+            <h3>Case Mini-Torre</h3>
+            <p>
+              Más compacto que la torre tradicional, ofrece buen espacio para componentes estándar con tamaño reducido.
+            </p>
+          </div>
+
+          <!-- Case Compacto -->
+          <div class="tipo-card">
+            <img src="Imagenes/compacto.jpg" alt="Case Compacto" />
+            <h3>Case Compacto</h3>
+            <p>
+              Diseñado para sistemas pequeños y portátiles, ideal para PCs de escritorio que requieren ahorro de espacio.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

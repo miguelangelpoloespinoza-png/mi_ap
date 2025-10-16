@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buses de Datos</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      .main-img {
+        max-width: 100%;
+        border-radius: 12px;
+        display: block;
+        margin: 20px auto;
+      }
+
+      .video-container {
+        width: 100%;
+        max-width: 560px;
+        margin: 0 auto 40px;
+      }
+
+      .video-container iframe {
+        width: 100%;
+        height: 315px;
+        border-radius: 12px;
+        border: none;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Buses de Datos</h1>
+
+      <h3>
+        Los <strong>buses de datos</strong> son canales o vías de comunicación que permiten la transferencia de información entre los distintos componentes de una computadora, como la CPU, la memoria y los dispositivos periféricos. Son fundamentales para el funcionamiento del sistema, ya que permiten que los datos viajen de un lugar a otro dentro del hardware.
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>Permiten la transmisión de datos entre la CPU y otros componentes como la memoria RAM y los dispositivos de entrada/salida.</li>
+        <li>Determinan la cantidad de bits que pueden transferirse simultáneamente. Por ejemplo, un bus de 64 bits puede mover más datos que uno de 32 bits.</li>
+        <li>Contribuyen a la velocidad general del sistema, ya que influyen directamente en el flujo de datos dentro del equipo.</li>
+      </ul>
+
+      <!-- Imagen principal -->
+      <img
+        src="Imagenes/buse_de_datos.jpg"
+        alt="Diagrama de buses de datos"
+        class="main-img"
+        width="500"
+      />
+
+      <!-- Título del video -->
+      <h2>Video explicativo:</h2>
+
+      <!-- Video correctamente integrado -->
+      <div class="video-container">
+        <iframe 
+          src="https://www.youtube.com/embed/Wjcw7pp1Dpo" 
+          title="Video sobre buses de datos" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- Tipos de buses -->
+      <section>
+        <h2>Tipos de Buses</h2>
+
+        <div class="tipos-container">
+          <!-- Bus de Datos -->
+          <div class="tipo-card">
+            <img src="Imagenes/datos.webp" alt="Bus de Datos" />
+            <h3>Bus de Datos</h3>
+            <p>
+              Transfiere datos entre el procesador, la memoria y otros dispositivos. Determina cuántos bits pueden enviarse al mismo tiempo.
+            </p>
+          </div>
+
+          <!-- Bus de Dirección -->
+          <div class="tipo-card">
+            <img src="Imagenes/direccion.jpg" alt="Bus de Dirección" />
+            <h3>Bus de Dirección</h3>
+            <p>
+              Indica la ubicación de memoria o dispositivo a donde se enviarán o desde donde se leerán los datos.
+            </p>
+          </div>
+
+          <!-- Bus de Control -->
+          <div class="tipo-card">
+            <img src="Imagenes/bus-de-control-1.jpg" alt="Bus de Control" />
+            <h3>Bus de Control</h3>
+            <p>
+              Transporta señales de control para coordinar y gestionar las operaciones del sistema (lectura, escritura, interrupciones, etc.).
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

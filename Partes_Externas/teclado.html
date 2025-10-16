@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teclado</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      .main-img {
+        max-width: 100%;
+        border-radius: 12px;
+        display: block;
+        margin: 20px auto;
+      }
+
+      .video-container {
+        width: 100%;
+        max-width: 560px;
+        margin: 0 auto 40px;
+      }
+
+      .video-container iframe {
+        width: 100%;
+        height: 315px;
+        border-radius: 12px;
+        border: none;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Teclado</h1>
+
+      <h3>
+        El <strong>teclado</strong> es un periférico de entrada fundamental en una computadora, utilizado para introducir texto, ejecutar comandos y controlar diversas funciones del sistema. Está compuesto por teclas organizadas de manera específica, que pueden incluir letras, números, símbolos y funciones especiales.
+        Existen diferentes tipos de teclados según su diseño, funcionalidad o propósito. Cada uno está orientado a mejorar la experiencia del usuario dependiendo del uso: escritura, videojuegos, accesibilidad o ergonomía.
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>Permite ingresar información mediante teclas alfanuméricas y de función.</li>
+        <li>Facilita la ejecución de comandos rápidos y accesos directos.</li>
+        <li>Puede adaptarse a diferentes necesidades: oficina, juegos, movilidad, etc.</li>
+      </ul>
+
+      <!-- Imagen principal -->
+      <img
+        src="Imagenes/teclado.jpg"
+        alt="Ejemplo de teclado"
+        class="main-img"
+        width="500"
+      />
+
+      <!-- Título del video -->
+      <h2>Video explicativo:</h2>
+
+      <!-- Video correctamente integrado -->
+      <div class="video-container">
+        <iframe 
+          src="" 
+          title="Video sobre teclados" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- Tipos de teclado -->
+      <section>
+        <h2>Tipos de Teclado</h2>
+
+        <div class="tipos-container">
+          <!-- Teclado mecánico -->
+          <div class="tipo-card">
+            <img src="Imagenes/mecanico.jpg" alt="Teclado Mecánico" />
+            <h3>Teclado Mecánico</h3>
+            <p>
+              Utiliza interruptores individuales para cada tecla, ofreciendo mayor durabilidad y respuesta táctil, ideal para gamers y escritores frecuentes.
+            </p>
+          </div>
+
+          <!-- Teclado de membrana -->
+          <div class="tipo-card">
+            <img src="Imagenes/membrana.jpg" alt="Teclado de Membrana" />
+            <h3>Teclado de Membrana</h3>
+            <p>
+              Más silencioso y económico, emplea capas de membranas para detectar pulsaciones. Es común en oficinas y entornos domésticos.
+            </p>
+          </div>
+
+          <!-- Teclado inalámbrico -->
+          <div class="tipo-card">
+            <img src="Imagenes/inalámbrico.jpg" alt="Teclado Inalámbrico" />
+            <h3>Teclado Inalámbrico</h3>
+            <p>
+              Se conecta vía Bluetooth o receptor USB, brindando mayor libertad de movimiento y orden en el escritorio.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

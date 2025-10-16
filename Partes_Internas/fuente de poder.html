@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fuente de Poder</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      /* Estilos para tarjetas de tipos */
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Fuente de Poder</h1>
+
+      <h3>
+        Una fuente de poder (también llamada fuente de alimentación) es un
+        dispositivo que convierte la corriente alterna (AC) de la red eléctrica
+        en corriente continua (DC) que necesitan los componentes de una
+        computadora. Además de transformar la energía, regula el voltaje para
+        que sea estable y seguro para los circuitos electrónicos.
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>
+          Convierte energía eléctrica de AC (corriente alterna) a DC (corriente
+          continua).
+        </li>
+        <li>
+          Proporciona múltiples voltajes (+12V, +5V, +3.3V) para distintos
+          componentes.
+        </li>
+        <li>Protege al sistema ante sobrecargas o picos de energía.</li>
+      </ul>
+
+      <!-- Imagen de fuente de poder -->
+      <img
+        src="Imagenes/fuente.jpg"
+        alt="Imagen de fuente de poder"
+        height="200"
+        width="200"
+      />
+
+      <!-- Título del video -->
+      <h2>Video explicativo:</h2>
+
+      <!-- Video centrado -->
+      <div style="display: flex; justify-content: center;">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/xbKr2iXnQ0c"
+          title="Video explicativo sobre la fuente de poder"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <!-- Apartado: Tipos de Fuente de Poder -->
+      <section>
+        <h2>Tipos de Fuente de Poder</h2>
+
+        <div class="tipos-container">
+          <!-- Tipo 1: Fuente ATX -->
+          <div class="tipo-card">
+            <img src="Imagenes/atk.jpg" alt="Fuente ATX" />
+            <h3>Fuente ATX</h3>
+            <p>
+              Estándar en computadoras de escritorio. Tiene múltiples conectores
+              y ventilación activa para alimentar todos los componentes.
+            </p>
+          </div>
+
+          <!-- Tipo 2: Fuente SFX -->
+          <div class="tipo-card">
+            <img src="Imagenes/sfx.jpg" alt="Fuente SFX" />
+            <h3>Fuente SFX</h3>
+            <p>
+              Fuente compacta ideal para equipos pequeños (Mini-ITX). Ofrece
+              buena eficiencia en tamaño reducido.
+            </p>
+          </div>
+
+          <!-- Tipo 3: Fuente Modular -->
+          <div class="tipo-card">
+            <img src="Imagenes/modular.jpg" alt="Fuente Modular" />
+            <h3>Fuente Modular</h3>
+            <p>
+              Permite conectar solo los cables necesarios. Mejora la organización
+              y el flujo de aire dentro del gabinete.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

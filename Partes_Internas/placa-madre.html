@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Placa Madre</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      /* Estilos para tarjetas */
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      /* Imagen principal */
+      .main-img {
+        max-width: 100%;
+        border-radius: 12px;
+        display: block;
+        margin: 20px auto;
+      }
+
+      /* Estilo para video */
+      .video-container iframe {
+        width: 100%;
+        max-width: 560px;
+        height: 315px;
+        border-radius: 12px;
+        border: none;
+        display: block;
+        margin: 0 auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Placa Madre</h1>
+
+      <h3>
+        La placa madre, también llamada motherboard o placa base, es el componente principal y fundamental de una computadora o dispositivo electrónico. Es una tarjeta de circuito impreso que actúa como el sistema nervioso central del equipo, ya que conecta y permite la comunicación entre todos los demás componentes y periféricos, como el procesador (CPU), la memoria RAM, el disco duro, la tarjeta gráfica, y los dispositivos externos.
+        Su función principal es integrar y coordinar el funcionamiento de los diferentes elementos para que trabajen juntos de manera eficiente. Además, la placa madre contiene chipsets, ranuras de expansión, conectores, puertos y circuitos que controlan la entrada y salida de datos, energía y señales eléctricas dentro del sistema.
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li>Es el conector donde se instala el procesador. Cada tipo de CPU (Intel, AMD) necesita un tipo de socket específico.</li>
+        <li>Se usan para conectar tarjetas adicionales como tarjetas gráficas, de sonido, de red, etc.</li>
+        <li>Determina qué tipo de procesadores, memorias RAM y dispositivos se pueden usar, por lo que es importante elegir una placa madre compatible con el resto de los componentes.</li>
+      </ul>
+
+      <!-- Imagen de placa madre -->
+      <img
+        src="Imagenes/placa-base-caracteristicas-funciones-variantes_gxmiph.webp" width="200" height="200"
+        alt="Imagen de una placa madre"
+        class="main-img"
+      />
+
+      <!-- Video explicativo -->
+      <h2>Video explicativo:</h2>
+      <div class="video-container">
+        <iframe
+          src="https://www.youtube.com/embed/Y4tVnaqszjo"
+          title="Video explicativo placa madre"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <!-- Tipos de Placa Madre -->
+      <section>
+        <h2>Tipos de Placa Madre</h2>
+
+        <div class="tipos-container">
+          <!-- Tipo 1: ATX -->
+          <div class="tipo-card">
+            <img src="Imagenes/atx.jpg" alt="Placa Madre ATX" />
+            <h3>ATX</h3>
+            <p>
+              El factor de forma más común en computadoras de escritorio, ofrece múltiples ranuras de expansión y conectores.
+            </p>
+          </div>
+
+          <!-- Tipo 2: Micro-ATX -->
+          <div class="tipo-card">
+            <img src="Imagenes/atx micro.webp" alt="Placa Madre Micro-ATX" />
+            <h3>Micro-ATX</h3>
+            <p>
+              Más compacta que la ATX, ideal para PCs más pequeñas sin perder muchas funcionalidades.
+            </p>
+          </div>
+
+          <!-- Tipo 3: Mini-ITX -->
+          <div class="tipo-card">
+            <img src="Imagenes/mini.jpg" alt="Placa Madre Mini-ITX" />
+            <h3>Mini-ITX</h3>
+            <p>
+              Tamaño muy reducido, utilizada en sistemas compactos y HTPCs, con limitadas ranuras de expansión.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

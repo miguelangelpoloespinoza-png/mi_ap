@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parlantes y Micrófonos</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      section {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      section h2 {
+        color: #2575fc;
+        text-align: center;
+        margin-bottom: 30px;
+      }
+
+      .tipos-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .tipo-card {
+        max-width: 280px;
+        background: #f0f4f8;
+        padding: 15px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .tipo-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .tipo-card img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+      }
+
+      .tipo-card h3 {
+        margin-bottom: 10px;
+        color: #2575fc;
+      }
+
+      .tipo-card p {
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      .main-img {
+        max-width: 100%;
+        border-radius: 12px;
+        display: block;
+        margin: 20px auto;
+      }
+
+      .video-container {
+        width: 100%;
+        max-width: 560px;
+        margin: 0 auto 40px;
+      }
+
+      .video-container iframe {
+        width: 100%;
+        height: 315px;
+        border-radius: 12px;
+        border: none;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Parlantes y Micrófonos</h1>
+
+      <h3>
+        Los <strong>parlantes</strong> y <strong>micrófonos</strong> son dispositivos periféricos que permiten la salida y entrada de sonido en una computadora. Los parlantes reproducen sonidos como música, efectos, notificaciones o voz, mientras que los micrófonos capturan el audio del entorno, como la voz del usuario para grabaciones, videollamadas o comandos de voz.
+        Ambos dispositivos son esenciales en actividades como reuniones virtuales, juegos, creación de contenido multimedia, accesibilidad y entretenimiento.
+      </h3>
+
+      <h2>Funciones Principales</h2>
+      <ul>
+        <li><strong>Parlantes:</strong> Reproducen sonido desde la computadora hacia el entorno.</li>
+        <li><strong>Micrófonos:</strong> Capturan sonido externo y lo transmiten a la computadora.</li>
+        <li>Son fundamentales para videollamadas, grabaciones, multimedia y accesibilidad.</li>
+      </ul>
+
+      <!-- Imagen principal -->
+      <img
+        src="Imagenes/parlantes y microfonos.jpg"
+        alt="Parlantes y micrófono"
+        class="main-img"
+        width="500"
+      />
+
+      <!-- Título del video -->
+      <h2>Video explicativo:</h2>
+
+      <!-- Video correctamente integrado -->
+      <div class="video-container">
+        <iframe 
+          src="https://www.youtube.com/embed/fczZBpLR7fA" 
+          title="Video sobre parlantes y micrófonos" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- Tipos de parlantes y micrófonos -->
+      <section>
+        <h2>Tipos de Parlantes y Micrófonos</h2>
+
+        <div class="tipos-container">
+          <!-- Parlantes estéreo -->
+          <div class="tipo-card">
+            <img src="Imagenes/esteros.jpg" alt="Parlantes estéreo" />
+            <h3>Parlantes Estéreo</h3>
+            <p>
+              Reproducen audio en dos canales (izquierdo y derecho), ideales para música, videos y juegos en casa u oficina.
+            </p>
+          </div>
+
+          <!-- Micrófono de diadema -->
+          <div class="tipo-card">
+            <img src="Imagenes/diadema.jpg" alt="Micrófono de diadema" />
+            <h3>Micrófono de Diadema</h3>
+            <p>
+              Integrado en audífonos, es ideal para videollamadas, juegos y dictado por voz. Cómodo y manos libres.
+            </p>
+          </div>
+
+          <!-- Micrófono de condensador -->
+          <div class="tipo-card">
+            <img src="Imagenes/condesador.jpg" alt="Micrófono de condensador" />
+            <h3>Micrófono de Condensador</h3>
+            <p>
+              De alta calidad, usado en estudios para grabación de voz y música. Requiere alimentación externa o interfaz.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
